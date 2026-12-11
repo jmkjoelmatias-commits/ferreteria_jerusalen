@@ -1,0 +1,21 @@
+{
+ "planos": 240,
+ "reales": 0,
+ "interiores_m": {
+  "error_modelo": 3.68,
+  "error_sin_modelo": 9.57,
+  "promedio_real": 15.08
+ },
+ "puertas": {
+  "error_modelo": 0.77,
+  "error_sin_modelo": 1.93,
+  "promedio_real": 4.73
+ },
+ "ventanas": {
+  "error_modelo": 1.0,
+  "error_sin_modelo": 4.12,
+  "promedio_real": 6.1
+ },
+ "lee_bien_las_medidas_totales": 0.796,
+ "ambientes_detectados": 0.613
+}

@@ -1,0 +1,1 @@
+{"ambientes": [{"nombre": "Dormitorio", "largo": 5, "ancho": 3.0, "techado": true}, {"nombre": "Baño", "largo": 5.0, "ancho": 5.0, "techado": true}, {"nombre": "Dormitorio", "largo": 5, "ancho": 3.0, "techado": true}], "largo_total": 11, "ancho_total": 5, "muros_interiores_m": 10.0, "puertas": 4, "ventanas": 7, "con_cotas": true}

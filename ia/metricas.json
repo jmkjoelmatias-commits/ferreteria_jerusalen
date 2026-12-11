@@ -1,0 +1,21 @@
+{
+ "filas": 7000,
+ "entrenamiento": 5600,
+ "prueba": 1400,
+ "segundos": 0.5,
+ "r2": {
+  "cemento_bolsas": 0.9678,
+  "fierro_m": 0.9958,
+  "alambre_kg": 0.9958,
+  "clavos_kg": 0.9952,
+  "ladrillos": 0.9973
+ },
+ "error_pct": {
+  "cemento_bolsas": 8.93,
+  "fierro_m": 4.37,
+  "alambre_kg": 4.41,
+  "clavos_kg": 3.67,
+  "ladrillos": 3.62
+ },
+ "entrenado": "2026-12-03 21:17:36"
+}

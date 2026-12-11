@@ -1,0 +1,7 @@
+opencv-python-headless
+numpy
+scikit-image
+scikit-learn
+joblib
+pytesseract
+pillow
